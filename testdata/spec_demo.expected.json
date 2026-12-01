@@ -1,0 +1,25 @@
+{
+  "releases": [
+    {
+      "package": "api",
+      "version": "1.1.0-rc.1",
+      "changelog": "## 1.1.0-rc.1\n\n### 新功能\n- api feature（6000000）\n"
+    },
+    {
+      "package": "apiclient",
+      "version": "0.1.0-rc.1",
+      "changelog": "## 0.1.0-rc.1\n\n### 新功能\n- client only（6000000）\n"
+    },
+    {
+      "package": "core",
+      "version": "1.5.0-rc.2",
+      "changelog": "## 1.5.0-rc.2\n\n### 问题修复\n- another core fix（6000000）\n"
+    },
+    {
+      "package": "web",
+      "version": "2.0.2-rc.1",
+      "changelog": "## 2.0.2-rc.1\n\n### 依赖更新\n- 更新依赖api到1.1.0-rc.1\n"
+    }
+  ],
+  "skipped_commits": 1
+}

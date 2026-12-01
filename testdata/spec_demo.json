@@ -1,0 +1,24 @@
+{
+  "prerelease_channel": "rc",
+  "packages": [
+    {"name": "api", "root": "services/api", "dependencies": []},
+    {"name": "apiclient", "root": "services/apiclient", "dependencies": []},
+    {"name": "web", "root": "web", "dependencies": ["api"]},
+    {"name": "core", "root": "core", "dependencies": []}
+  ],
+  "tags": [
+    {"name": "core@v1.4.2", "commit_index": 0},
+    {"name": "core@v1.5.0-rc.1", "commit_index": 2},
+    {"name": "web@v2.0.1", "commit_index": 0},
+    {"name": "api@v1.0.0", "commit_index": 0}
+  ],
+  "commits": [
+    {"id": "60000001aaaaaaaa", "message": "chore: baseline", "files": ["base"]},
+    {"id": "60000002bbbbbbbb", "message": "fix: core bug", "files": ["core/a.go"]},
+    {"id": "60000003cccccccc", "message": "feat: core feature", "files": ["core/b.go"]},
+    {"id": "60000004dddddddd", "message": "fix: another core fix", "files": ["core/c.go"]},
+    {"id": "60000005eeeeeeee", "message": "feat: api feature", "files": ["services/api/x.go"]},
+    {"id": "60000006ffffffff", "message": "feat: client only", "files": ["services/apiclient/x.go"]},
+    {"id": "6000000701010101", "message": "random unformatted commit", "files": ["core/d.go"]}
+  ]
+}
